@@ -157,7 +157,7 @@ const Register = () => {
           {/* Submit Button */}
           <button
             type="submit"
-            className="w-full py-2 px-4 bg-black text-white font-medium hover:bg-gray-900"
+            className="w-full py-2 px-4 bg-blue-500 text-white font-medium hover:bg-blue-400"
           >
             Register
           </button>
